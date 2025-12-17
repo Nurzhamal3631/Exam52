@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c69230c5-cc95-412f-b100-ad37ab537b4c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../cher/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/cher.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/CourierDelivery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/CreditCardPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/IDelivery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/IPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cher/src/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/cherno.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Fleet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Garage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Motorcycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/h1/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/h1/Linrary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/h1/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/h1/Reader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/l2/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/l2/CarFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/l2/Transport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/l2/TransportFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/lv/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/lv/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/lv/Manager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/lv/Worker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/p5/Logger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/p6/ICostCalculationStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/p6/Plane.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/p6/TravelBookingContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/Document.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/DocumentCreator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/Letter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/LetterCreator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/Report.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cherno/src/one/с/oReportCreator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/exam.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/UserFileSaver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/UserFormatter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../untitled/Module1/Module1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../untitled/untitled/untitled.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../untitled/.idea/modules.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="36xscpTeiukm4vClgpZuQpYruG7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "D:/разр.моб.прил/exam/src/Main.java"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="exam" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c69230c5-cc95-412f-b100-ad37ab537b4c" name="Changes" comment="" />
+      <created>1765959640459</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765959640459</updated>
+    </task>
+    <servers />
+  </component>
+</project>
